@@ -2,6 +2,3 @@
 /data/
 *.pkl
 *.zip
-*.csv
-*.pdf
-*.ipynb
