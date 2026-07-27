@@ -1,0 +1,7 @@
+﻿# Large datasets and generated artifacts
+/data/
+*.pkl
+*.zip
+*.csv
+*.pdf
+*.ipynb
