@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 
-from blocks import ConvBlock
+from .blocks import ConvBlock
 
 
 
@@ -77,10 +77,10 @@ class CNNEncoder(nn.Module):
      def forward(self, x):
 
         x = self.features(x)
-        print("After CNN:", x.shape)
+        #print("After CNN:", x.shape)
 
         x = self.flatten(x)
-        print("After Flatten:", x.shape)
+        #print("After Flatten:", x.shape)
 
         z = self.fc1(x)
         #x = self.relu(x)
